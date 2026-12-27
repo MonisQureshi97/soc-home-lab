@@ -1,0 +1,15 @@
+# Installers, disk images and captures
+*.iso
+*.ova
+*.vdi
+*.msi
+*.deb
+*.exe
+*.zip
+*.pcap
+*.pcapng
+*.evtx
+
+# Private lab details and unredacted evidence
+private/
+*.local.*
